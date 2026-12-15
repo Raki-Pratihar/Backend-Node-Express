@@ -253,9 +253,9 @@ const userSchema = new mongoose.Schema({
         unique: true,
         lowercase: true
     },
-    Password: {
+    password: {
         type: String,
-        required: [true, "password in required"]
+        required: [true, "password is required"]
     }
 }, {timestamps: true}
 )
