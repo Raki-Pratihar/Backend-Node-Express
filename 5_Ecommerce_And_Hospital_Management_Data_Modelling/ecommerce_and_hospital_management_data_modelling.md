@@ -276,3 +276,5 @@ const medicalRecordSchema = new mongoose.Schema({}, {timestamps: true})
 
 export const MedicalRecord = mongoose.model("MedicalRecord", medicalRecordSchema)
 ```
+
+<-- 18-12-2026 -->
